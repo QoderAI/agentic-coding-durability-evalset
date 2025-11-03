@@ -1,0 +1,21 @@
+name: Task Suggestion
+description: Suggest a new language/stack or task for the evaluation set
+title: "[Task]: "
+labels: ["enhancement"]
+body:
+  
+  - type: input
+    id: language-stack
+    attributes:
+      label: Language/Stack
+      placeholder: e.g., Python/Django, Go/Fiber, React/Next.js
+    validations:
+      required: true
+  
+  - type: textarea
+    id: description
+    attributes:
+      label: Task Description
+      placeholder: Briefly describe the task or use case, including repository url and task prompt.
+    validations:
+      required: true

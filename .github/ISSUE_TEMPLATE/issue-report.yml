@@ -1,0 +1,29 @@
+name: Issue Report
+description: Report issues such as excessive credit consumption
+title: "[Issue]: "
+labels: ["bug"]
+body:
+  
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      placeholder: e.g., On agentic-coding-durability-evalset/spring-petclinic
+    validations:
+      required: true
+
+  - type: textarea
+    id: task
+    attributes:
+      label: Task Description
+      placeholder: Describe task prompt and expected behavior
+    validations:
+      required: true
+  
+  - type: textarea
+    id: issue
+    attributes:
+      label: Issue Description
+      placeholder: Describe the issue (e.g., credits consumed too quickly, unexpected behavior)
+    validations:
+      required: true
